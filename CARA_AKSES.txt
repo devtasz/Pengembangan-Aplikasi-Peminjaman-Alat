@@ -1,0 +1,42 @@
+============================================================
+CARA MENJALANKAN APLIKASI TOOLLEND
+============================================================
+
+CARA 1 - PALING MUDAH (php artisan serve):
+-------------------------------------------
+1. Buka Command Prompt / Terminal
+2. Masuk ke folder: cd "C:\xampp\htdocs\Pengembangan Aplikasi Peminjaman Alat\laravel"
+3. Jalankan: php artisan serve
+4. Buka browser: http://127.0.0.1:8000
+
+CARA 2 - Via XAMPP Apache:
+-------------------------------------------
+Buka browser, ketik URL ini:
+http://localhost/Pengembangan%20Aplikasi%20Peminjaman%20Alat/laravel/public
+
+CARA 3 - Virtual Host XAMPP (Permanen):
+-------------------------------------------
+1. Buka file: C:\xampp\apache\conf\extra\httpd-vhosts.conf
+2. Tambahkan di bagian bawah:
+
+<VirtualHost *:80>
+    ServerName toollend.local
+    DocumentRoot "C:/xampp/htdocs/Pengembangan Aplikasi Peminjaman Alat/laravel/public"
+    <Directory "C:/xampp/htdocs/Pengembangan Aplikasi Peminjaman Alat/laravel/public">
+        AllowOverride All
+        Require all granted
+    </Directory>
+</VirtualHost>
+
+3. Buka file: C:\Windows\System32\drivers\etc\hosts
+   Tambahkan: 127.0.0.1 toollend.local
+
+4. Restart Apache di XAMPP Control Panel
+5. Buka browser: http://toollend.local
+
+============================================================
+AKUN LOGIN:
+  Admin    : admin    / admin123
+  Petugas  : petugas  / petugas123
+  Peminjam : peminjam / peminjam123
+============================================================
